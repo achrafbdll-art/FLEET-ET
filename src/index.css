@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Luxury Custom Colors */
+  --color-gold-50: #FAF8F5;
+  --color-gold-100: #F3EFE9;
+  --color-gold-200: #E6DFD3;
+  --color-gold-300: #D5CAB5;
+  --color-gold-400: #BFB095;
+  --color-gold-500: #A89676;
+  --color-gold-600: #8E7C5D;
+  --color-gold-700: #74644A;
+  --color-gold-800: #5D4F3B;
+  --color-gold-900: #463B2D;
+  --color-gold-accent: #C5A880; /* Brushed gold */
+  
+  --color-forest-950: #0B1914; /* Deep luxury green */
+  --color-forest-900: #10241C;
+  --color-forest-800: #18372B;
+  --color-forest-700: #224D3D;
+  --color-forest-600: #2C634F;
+  --color-navy-950: #09121E; /* Deep luxury navy */
+  --color-navy-900: #0F1D30;
+  --color-navy-800: #172D4A;
+  --color-navy-700: #223F66;
+}
+
+/* Base styling overrides for premium feels */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #FAF8F5; /* var(--color-gold-50) */
+  color: #09121E; /* var(--color-navy-950) */
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8E7C5D;
+}

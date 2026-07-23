@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Efficient Technology1",
+  "description": "Leader de la télématique embarquée, gestion intelligente de flotte de véhicules et sécurité routière au Maroc depuis 2007. Solutions de géolocalisation haute précision et d\u0027éco-conduite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
